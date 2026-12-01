@@ -35,13 +35,13 @@ namespace Nim_loukili
                     {
                         AktuellerSpieler = 1;
                     }
+                    AnzeigeAktualisieren();
                 }
             }
-            else 
+            else
             {
-                
+                MessageBox.Show("Nicht genug Hölzer übrig!");
             }
-           
         }
         private void Form1_Load(object sender, EventArgs e)
         {
