@@ -11,7 +11,8 @@ namespace Nim_loukili
         }
         private void AnzeigeAktualisieren() //Hilfe von KI, Damit der wert auch sinkt und nicht immer 15 bleibt
         {
-
+            lblAnzahl.Text = "Verbleibende Hölzer: " + Hoelzer.ToString();
+            lblSpieler.Text = "Am Zug: Spieler " + AktuellerSpieler.ToString();
         }
 
         private void ZugMachen(int anzahl)           //Hilfe von KI, Damit auch was pasiert
@@ -26,7 +27,14 @@ namespace Nim_loukili
                 }
                 else
                 {
-
+                    if(AktuellerSpieler == 1)
+                    {
+                        AktuellerSpieler = 2;
+                    }
+                    else
+                    {
+                        AktuellerSpieler = 1;
+                    }
                 }
             }
             else 
@@ -47,17 +55,17 @@ namespace Nim_loukili
 
         private void btnNehmen3_Click(object sender, EventArgs e)
         {
-
+            ZugMachen(3);
         }
 
         private void btnNehmen2_Click(object sender, EventArgs e)
         {
-
+            ZugMachen(2);
         }
 
         private void btnNehmen1_Click(object sender, EventArgs e)
         {
-            
+            ZugMachen(1);
         }
     }
 }
